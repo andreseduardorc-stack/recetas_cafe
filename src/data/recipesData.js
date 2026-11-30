@@ -1215,6 +1215,69 @@ export const RECIPES_DATA = [
     "baristaTip": "El ritual del Bicerin exige no remover nunca la copa con la cuchara para que cada trago pase de la suavidad láctea al vigor del café y finalmente al dulzor del cacao.",
     "source": "Caffè Al Bicerin dal 1763 (Torino)"
   }
+,
+  {
+    "id": "kalita-wave-185",
+    "name": "Kalita Wave 185 de Fondo Plano",
+    "category": "filtrados",
+    "categoryName": "Filtrados y Cafeteras Manuales",
+    "origin": "Japón (Kalita Co., Tokio)",
+    "difficulty": "Intermedio",
+    "time": "4 min",
+    "timeMinutes": 4,
+    "grindSize": "Media (como sal marina fina)",
+    "ratio": "1:16 (22g de café y 350ml de agua)",
+    "coffeeGrams": 22,
+    "waterMl": 350,
+    "temp": "93°C",
+    "flavorNotes": [
+      "Cuerpo redondo",
+      "Dulzor estable",
+      "Menos acidez punzante que el V60",
+      "Taza indulgente"
+    ],
+    "tags": [
+      "japon",
+      "kalita",
+      "fondo plano",
+      "pour over",
+      "filtrado",
+      "uniforme"
+    ],
+    "image": "https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=800&q=80",
+    "shortDesc": "El filtrado de fondo plano y tres agujeros: la cama de café queda nivelada y el agua la atraviesa de forma pareja, así que perdona los errores de vertido mucho mejor que un cono.",
+    "longDesc": "A diferencia del V60, cuyo cono hace que el café se acumule en la punta, el Kalita Wave tiene base plana y tres orificios pequeños que regulan el caudal. El filtro ondulado toca las paredes solo por las crestas, de modo que el agua no se escapa por los lados. El resultado es una extracción más uniforme y una taza más difícil de estropear.",
+    "ingredients": [
+      {
+        "item": "Café de especialidad de tueste medio",
+        "amount": "22g",
+        "baseQty": 22,
+        "unit": "g"
+      },
+      {
+        "item": "Agua filtrada a 93°C",
+        "amount": "350ml",
+        "baseQty": 350,
+        "unit": "ml"
+      },
+      {
+        "item": "Filtro ondulado Kalita Wave 185",
+        "amount": "1 unidad",
+        "baseQty": 1,
+        "unit": "unidad"
+      }
+    ],
+    "steps": [
+      "Coloca el filtro ondulado y enjuágalo con agua caliente para quitarle el sabor a papel y precalentar la jarra. Tira esa agua.",
+      "Añade los 22g de café molido medio y sacude el soporte para nivelar la cama.",
+      "Primer vertido: 50ml en espiral desde el centro. Espera 45 segundos de preinfusión; el café hinchará como una esponja.",
+      "Segundo vertido: hasta los 200ml, en círculos lentos sin tocar las paredes del filtro.",
+      "Tercer vertido: hasta los 350ml, manteniendo el nivel de agua constante.",
+      "El goteo debe terminar entre los 3:00 y los 3:45 minutos. Gira la jarra para homogeneizar antes de servir."
+    ],
+    "baristaTip": "El fondo plano premia la paciencia: si viertes de golpe, el agua se escapa por los tres agujeros sin extraer. Mantén un hilo fino y constante y deja que la cama trabaje.",
+    "source": "Kalita Co. (Japón), fabricante del método de fondo plano"
+  }
 
 ];
 
