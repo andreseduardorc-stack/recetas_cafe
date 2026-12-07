@@ -1278,6 +1278,70 @@ export const RECIPES_DATA = [
     "baristaTip": "El fondo plano premia la paciencia: si viertes de golpe, el agua se escapa por los tres agujeros sin extraer. Mantén un hilo fino y constante y deja que la cama trabaje.",
     "source": "Kalita Co. (Japón), fabricante del método de fondo plano"
   }
+,
+  {
+    "id": "cortado-espanol",
+    "name": "Cortado Español de Barra",
+    "category": "clasicos",
+    "categoryName": "Clásicos de Cafetería",
+    "origin": "España (barras de toda la península)",
+    "difficulty": "Fácil",
+    "time": "3 min",
+    "timeMinutes": 3,
+    "grindSize": "Fina (Espresso)",
+    "ratio": "1:1 (35ml de espresso y 35ml de leche texturizada)",
+    "coffeeGrams": 18,
+    "waterMl": 35,
+    "milkMl": 35,
+    "temp": "93°C el café; la leche nunca por encima de 65°C",
+    "flavorNotes": [
+      "Cacao suave",
+      "Leche templada",
+      "Acidez domada",
+      "Final corto y limpio"
+    ],
+    "tags": [
+      "espana",
+      "cortado",
+      "espresso",
+      "leche",
+      "clasico",
+      "rapido",
+      "barra"
+    ],
+    "image": "https://images.unsplash.com/photo-1508088405209-fbd63b6a4f50?auto=format&fit=crop&w=800&q=80",
+    "shortDesc": "El café de media mañana de cualquier barra española: un espresso al que se le quita el filo con un golpe justo de leche, sin llegar a convertirlo en un café con leche.",
+    "longDesc": "Cortar el café es exactamente eso: añadir la leche suficiente para redondear la amargura del espresso y ni una gota más. La proporción ronda el uno a uno, así que el café manda y la leche acompaña. Se sirve en vaso de cristal pequeño, que enfría menos que la loza fría y deja ver las dos capas antes de mezclarse.",
+    "ingredients": [
+      {
+        "item": "Café en grano de tueste medio, recién molido",
+        "amount": "18g",
+        "baseQty": 18,
+        "unit": "g"
+      },
+      {
+        "item": "Espresso doble recién extraído",
+        "amount": "35ml",
+        "baseQty": 35,
+        "unit": "ml"
+      },
+      {
+        "item": "Leche entera fría",
+        "amount": "35ml",
+        "baseQty": 35,
+        "unit": "ml"
+      }
+    ],
+    "steps": [
+      "Calienta el vaso de cristal con un chorro de agua caliente y vacíalo.",
+      "Extrae un espresso doble corto, de unos 35ml, directamente en el vaso.",
+      "Texturiza 35ml de leche entera con la lanceta buscando microespuma brillante, no espuma de burbuja gorda.",
+      "Golpea la jarra contra la encimera y gírala para romper cualquier burbuja grande.",
+      "Vierte la leche por el centro, despacio, hasta llenar el vaso. Debe quedar un sello claro en la superficie, no un dibujo."
+    ],
+    "baristaTip": "Si la leche pasa de 65°C pierde el dulzor natural y empieza a saber a cocida; en un volumen tan pequeño eso ocurre en segundos, así que corta el vapor antes de lo que te pide el instinto.",
+    "source": "Tradición cafetera española de barra"
+  }
 
 ];
 
